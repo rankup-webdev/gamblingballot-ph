@@ -2,7 +2,7 @@
 
 50 online casinos and betting sites registered with PAGCOR for players in the Philippines, rated by players. No affiliate links, no paid places. 21+ only.
 
-**[Website](https://rankup-webdev.github.io/gamblingballot-ph/)** · **[Open the app](https://gamblingballot-ph.pages.dev/)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp)** · [Philippine Amusement and Gaming Corporation (PAGCOR)](https://www.pagcor.ph/regulatory/cegs.php)
+**[Website](https://rankup-webdev.github.io/gamblingballot-ph/)** · **[Open the app](https://gamblingballot-ph.pages.dev/?src=readme)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp=readme)** · [Philippine Amusement and Gaming Corporation (PAGCOR)](https://www.pagcor.ph/regulatory/cegs.php)
 
 > Gambling is paid entertainment, and over time the operator wins. Set a limit first, never chase losses, never borrow to play. 21+ only. If gambling stops being fun, free and confidential help is available: [National Problem Gambling Helpline (NPGH)](https://www.npgh.ph/) ((02) 8248 9568)
 
@@ -54,7 +54,7 @@ No. Places depend only on votes, and the project has no affiliate deals.
 
 ### Do you store my Telegram details?
 
-No. With a vote we store a code made from your Telegram ID. We do not store the ID itself, your name or your IP address.
+No. With a vote or a brand request we store a code made from your Telegram ID. We do not store the ID itself, your name or your IP address.
 
 ## The same project in other countries
 
