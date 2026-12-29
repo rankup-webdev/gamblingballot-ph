@@ -30,6 +30,12 @@ PAGCOR runs an online self-exclusion service called OSEA.
 
 The National Problem Gambling Helpline is open 24 hours on (02) 8248 9568.
 
+## 50 licensed brands in the registry
+
+123Go · 747 · 789Bingo · Bet88 · Betano · BigBunny · Buenas · ByBet · Casino Maxx · Casino Plus · CrazywinGo · D'Heights Online · DeskGame · DigitalWin · eGames · Fairplay · FBM Play · Filbet · FUNaloMAX · Gamezone · Gbet · Hann Online · IGO · Inplay · Jackpot Combo · Juan365 · LakiWin · Lavie Resort & Casino Manila · Legend Link · Lucky Taya · Luckyi · MegaPerya · MegaSportsWorld (MSW) · MGame · Midori Online · Newport Epic World · Ninogaming · NuSTAR · Okada Online · OKBet · Patokgame · PT Gaming · S5 Arena · SayaKing · SG8 · Solaire Online · SportsPlus · Winford · Winzir · WOWGames
+
+Source: Philippine Amusement and Gaming Corporation (PAGCOR), checked on December 27, 2026. The order is alphabetical, and a place on the list is not a recommendation.
+
 ## How the player rating works
 
 The app deals the brands as a deck of cards and asks one question about each: would you recommend it? Swipe right for yes, left for no, and down if you have never played there. A brand you have not played with is left out of the count, so nobody has to guess. The website shows the current top ten, read live from the app.

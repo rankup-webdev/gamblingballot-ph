@@ -24,7 +24,7 @@ async function rating() {
     const [{ brands }, tally] = await Promise.all([get('brands.json'), get(`/api/rating?geo=${geoId}`)]);
     const today = new Date().toISOString().slice(0, 10);
     const { ranked } = rank(brands.filter((b) => !b.licenceUntil || b.licenceUntil >= today), tally.brands, minVotes);
-    if (!ranked.length) return say(fill(t.rateNone, { min: minVotes }));
+    if (!ranked.length) { const a = el('a', 'cta', t.rateVote); a.href = document.querySelector('.go a').href; return say(fill(t.rateNone, { min: minVotes }), a); }
     box.replaceChildren(el('ol', '', ...ranked.slice(0, 10).map(({ b, up, total }, i) => {
       const logo = el('span', 'logo', b.logo ? '' : b.name.replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2).toUpperCase());
       logo.setAttribute('aria-hidden', 'true');
@@ -58,6 +58,9 @@ function arm(c, k) {
   c.onclick = () => { if (Math.abs(dx) < 6 && dy < 6) go(k); };
   c.onkeydown = (e) => { const w = ['ArrowRight', 'ArrowLeft', 'ArrowDown'].indexOf(e.key); if (w >= 0) { e.preventDefault(); go(w); } };
 }
+// A licence that has run out since the page was built is not listed.
+const now = new Date().toISOString().slice(0, 10);
+for (const li of document.querySelectorAll('.brands [data-until]')) if (li.dataset.until < now) li.remove();
 deal();
 rating();
 // The official texts take turns at random.
