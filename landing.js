@@ -12,7 +12,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
 async function rating() {
   const box = $('rating'), say = (text, ...more) => box.replaceChildren(el('p', '', text), ...more);
   const visitor = localVisitor(geo) ?? await locate({ geoWorker: new URL('/api/geo', app).href, traceEndpoint });
-  const d = decide(geo, visitor, geos);
+  const d = visitor?.preview ? { state: 'ok' } : decide(geo, visitor, geos);
   if (d.state === 'unknown' || d.state === 'ask-region') return say(t.rateUnknown);
   if (d.state === 'mismatch') {
     if (!d.target) return say(fill(t.rateAway, { country: country(geo) }));
