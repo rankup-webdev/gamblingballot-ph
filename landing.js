@@ -1,7 +1,7 @@
 import { countryName, decide, localVisitor, locate } from './geo.js';
 import { rank } from './rank.js';
 
-const { geoId, geo, geos, app, traceEndpoint, minVotes, t, warnings } = JSON.parse(document.getElementById('config').textContent);
+const { geoId, geo, geos, app, traceEndpoint, minVotes, thinVotes, t, warnings } = JSON.parse(document.getElementById('config').textContent);
 const $ = (id) => document.getElementById(id);
 const fill = (s, v = {}) => s.replace(/\{(\w+)\}/g, (_, k) => v[k] ?? '');
 const el = (tag, cls, ...kids) => { const n = document.createElement(tag); if (cls) n.className = cls; n.append(...kids); return n; };
@@ -29,7 +29,7 @@ async function rating() {
       const logo = el('span', 'logo', b.logo ? '' : b.name.replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2).toUpperCase());
       logo.setAttribute('aria-hidden', 'true');
       if (b.logo) { const img = el('img'); img.alt = ''; img.src = new URL(b.logo, app).href; logo.append(img); }
-      return el('li', '', el('b', '', i + 1), logo, el('span', '', b.name, el('small', '', fill(t.rateLine, { n: total }))), el('strong', '', Math.round(up / total * 100) + '%'));
+      return el('li', '', el('b', '', i + 1), logo, el('span', '', b.name, el('small', '', fill(t.rateLine, { n: total }) + (total < thinVotes ? ' · ' + t.rateThin : ''))), el('strong', '', Math.round(up / total * 100) + '%'));
     })), el('p', '', t.rateNote));
   } catch { say(t.rateFail); }
 }
